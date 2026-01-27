@@ -1,34 +1,168 @@
-Privacy Policy
+1. Introduction
 
-Jeeteak takes your privacy seriously. To better protect your privacy, we provide this privacy policy notice explaining the way your personal information is collected and used.
+Welcome to jeeteak .
+This Privacy Policy describes how Pulseing Road Company for General Trading and Transportation, Ltd., located at 615, St. 18, H. 1/19, Iraq, collects, uses, stores, and shares personal data when you use our mobile application and services.
 
-Collection of Routine Information
+By using the App, you acknowledge that you have read and understood this Privacy Policy.
 
-This app tracks basic information about its users. This information includes, but is not limited to, IP addresses, app details, timestamps, and referring pages. None of this information can personally identify specific users of this app. The information is tracked for routine administration and maintenance purposes.
+2. Information We Collect
+a. Personal Information
 
-Cookies
+Full name
 
-Where necessary, this app uses cookies to store information about a user’s preferences and history in order to better serve the user and/or present the user with customized content.
+Phone number
 
-Advertisement and Other Third Parties
+Email address
 
-Advertising partners and other third parties may use cookies, scripts, and/or web beacons to track user activities on this app in order to display advertisements and other useful information. Such tracking is done directly by the third parties through their own servers and is subject to their own privacy policies. This app has no access or control over these cookies, scripts, and/or web beacons that may be used by third parties. Learn how to opt out of Google’s cookie usage
-.
+b. Location Data (Required Disclosure – Google Play & App Store)
 
-Links to Third Party Websites
+We collect precise location data, including:
 
-We have included links in this app for your use and reference. We are not responsible for the privacy policies on these websites. You should be aware that the privacy policies of these websites may differ from our own.
+Real-time location of truck drivers
 
-Security
+Background location data, even when the app is not actively in use, only during an active transportation or delivery process
 
-The security of your personal information is important to us, but remember that no method of transmission over the Internet, or method of electronic storage, is 100% secure. While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee its absolute security.
+This is essential to:
 
-Changes To This Privacy Policy
+Track shipments in real time
 
-This Privacy Policy is effective as of December 6, 2025 and will remain in effect except with respect to any changes in its provisions in the future, which will be in effect immediately after being posted on this page.
+Provide accurate estimated arrival times
 
-We reserve the right to update or change our Privacy Policy at any time and you should check this Privacy Policy periodically. If we make any material changes to this Privacy Policy, we will notify you either through the email address you have provided us, or by placing a prominent notice in our app.
+Ensure coordination between drivers and customers
 
-Contact Information
+Improve safety and service reliability
 
-For any questions or concerns regarding the privacy policy, please send us an email to: jjeeteak@gnpoll.com
+📌 Location tracking stops when the transportation task is completed.
+
+c. Commercial Information
+
+Booking and shipment details
+
+Pricing and transaction history
+
+d. Payment Information
+
+Payments are processed securely through third-party payment providers.
+We do not store full credit/debit card details.
+
+e. Technical & Usage Information
+
+Device type and operating system
+
+IP address
+
+App usage and diagnostic data
+
+3. How We Use Your Information
+
+We use collected data to:
+
+Provide transportation and logistics services
+
+Enable real-time shipment tracking
+
+Connect customers with truck drivers
+
+Process bookings and payments
+
+Improve app performance and user experience
+
+Detect fraud and ensure platform security
+
+Comply with legal and regulatory obligations
+
+4. Legal Basis for Processing (GDPR)
+
+If you are located in the European Union, we process your personal data based on:
+
+Your consent
+
+Performance of a contract
+
+Legal obligations
+
+Legitimate business interests
+
+5. Data Sharing
+
+We do not sell personal data.
+
+We may share information with:
+
+Drivers and customers to complete transportation services
+
+Payment service providers
+
+Map and location service providers (e.g., Google Maps / Google Places)
+
+Cloud hosting and technical service providers
+
+Government or legal authorities when required by law
+
+6. Sensitive Personal Information
+
+Precise geolocation data is considered sensitive personal information under applicable laws (CPRA).
+We use this data strictly for core app functionality and not for advertising or profiling.
+
+7. Data Retention
+
+We retain personal data only for as long as necessary to:
+
+Provide our services
+
+Meet legal, accounting, or regulatory requirements
+
+8. Your Privacy Rights
+a. GDPR Rights (EU Users)
+
+You have the right to:
+
+Access your data
+
+Correct inaccurate data
+
+Request deletion
+
+Restrict or object to processing
+
+Data portability
+
+Withdraw consent at any time
+
+b. California Privacy Rights (CCPA / CPRA & CalOPPA)
+
+California residents have the right to:
+
+Know what personal data is collected
+
+Request deletion or correction
+
+Limit the use of sensitive personal data
+
+Opt out of the sale or sharing of personal data (we do not sell data)
+
+Non-discrimination for exercising privacy rights
+
+9. Children’s Privacy
+
+The App is not intended for children under the age of 13.
+We do not knowingly collect personal information from children.
+
+10. Security
+
+We use reasonable administrative, technical, and physical safeguards to protect personal data from unauthorized access, loss, or misuse.
+
+11. Third-Party Services
+
+The App may contain links to or integrations with third-party services. We are not responsible for their privacy practices.
+
+12. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted in the App with an updated revision date.
+
+13. Contact Us
+
+If you have questions about this Privacy Policy or your data, contact us at:
+
+🏢 Company: Pulseing Road Company for General Trading and Transportation, Ltd.
+📍 Address: 615, St. 18, H. 1/19, Iraq
